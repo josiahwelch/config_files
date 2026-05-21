@@ -23,3 +23,5 @@ set noexpandtab
 set mouse=a
 set t_ks=
 set t_ke=
+colo evening
+set guioptions -=T

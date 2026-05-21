@@ -23,12 +23,14 @@ apm -A
 
 # if you have a ThinkPad, the following lines enable TrackPoint
 # scrolling by dragging with the middle button.
-xinput set-prop 8 278 0.375
-xinput set-prop 8 285 12.5
+# xinput set-prop 8 278 0.375
+# xinput set-prop 8 285 12.5
 xinput set-prop "/dev/wsmouse" "WS Pointer Wheel Emulation" 1 
 xinput set-prop "/dev/wsmouse" "WS Pointer Wheel Emulation Button" 2 
 xinput set-prop "/dev/wsmouse" "WS Pointer Wheel Emulation Axes" 6 7 4 5 
 xinput set-button-map "/dev/wsmouse" 3 2 1
+
+doas wsconsctl mouse1.scaling=5
 
 #export ENV=$HOME/.kshrc
 # xsetroot -solid steelblue
