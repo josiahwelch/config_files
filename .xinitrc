@@ -25,16 +25,20 @@ apm -A
 # scrolling by dragging with the middle button.
 # xinput set-prop 8 278 0.375
 # xinput set-prop 8 285 12.5
+xinput set-prop 8 278 0.15625
+xinput set-prop 8 280 1
+xinput set-prop 8 277 2
 xinput set-prop "/dev/wsmouse" "WS Pointer Wheel Emulation" 1 
 xinput set-prop "/dev/wsmouse" "WS Pointer Wheel Emulation Button" 2 
 xinput set-prop "/dev/wsmouse" "WS Pointer Wheel Emulation Axes" 6 7 4 5 
 xinput set-button-map "/dev/wsmouse" 3 2 1
 
-doas wsconsctl mouse1.scaling=5
+# doas wsconsctl mouse1.scaling=5
 
 #export ENV=$HOME/.kshrc
 # xsetroot -solid steelblue
-openbsd-wallpaper
+# openbsd-wallpaper
+xwallpaper --daemon --zoom ~/Pictures/Kodak\ 188.jpg
 exec cwm
 
 # exec ck-launch-session startplasma-x11
