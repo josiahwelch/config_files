@@ -1,2 +1,4 @@
 bind-key Print screengrab
 bind-key S-Print scrot Pictures/Screenshots/screenshot.jpg
+bind-key F7 "xrandr --output VGA-1 --auto"
+bind-key S-F7 "xrandr --output VGA-1 --auto --left-of LVDS-1"
